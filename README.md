@@ -8,37 +8,16 @@ This project demonstrates the deployment of a **Highly Available Web Application
 
 # 🏗️ Architecture Diagram
 
-```text
-                     Internet
-                         │
-                         ▼
-           Application Load Balancer (ALB)
-                         │
-          ┌──────────────┴──────────────┐
-          │                             │
-          ▼                             ▼
-   EC2 Instance 1                 EC2 Instance 2
-  (Apache Installed)             (Apache Installed)
-          │                             │
-          └──────────────┬──────────────┘
-                         │
-                         ▼
-                    Target Group
-                         │
-                         ▼
-                Auto Scaling Group
-                         │
-                         ▼
-                 Launch Template
-```
+The following diagram illustrates the complete AWS networking architecture deployed by the CloudFormation template.
+
+![Architecture](architecture-diagram.png)
 
 ---
 
 # ☁️ CloudFormation
 
 ```text
-cloudformation/
-└── template.yaml
+cloudformation.yaml
 ```
 
 The CloudFormation template automatically creates:
@@ -111,11 +90,8 @@ The CloudFormation template automatically creates:
 aws-highly-available-web-app-alb-autoscaling/
 │
 ├── README.md
-├── cloudformation/
-│   └── template.yaml
-│
-├── architecture/
-│   └── architecture-diagram.png
+├── cloudformation.yaml
+├── architecture-diagram.png
 │
 ├── screenshots/
 │   ├── 01-cloudformation-stack.png
