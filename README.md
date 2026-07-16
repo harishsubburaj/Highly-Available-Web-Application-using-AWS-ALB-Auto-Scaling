@@ -92,7 +92,6 @@ aws-highly-available-web-app-alb-autoscaling/
 ├── README.md
 ├── cloudformation.yaml
 ├── architecture-diagram.png
-│
 ├── screenshots/
 │   ├── 01-cloudformation-stack.png
 │   ├── 02-vpc-resource-map.png
